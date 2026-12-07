@@ -1,0 +1,3 @@
+BacterialSpot
+CurlVirus
+HealthyLeaf
